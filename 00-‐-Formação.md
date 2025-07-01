@@ -1,6 +1,6 @@
 **Formação**
 
-00 - [Formação Básica Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) - Aula 02 - 20:00 <br>
+00 - [Formação Básica Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) - Aula 02 - 1:10:00 <br>
 01 - [Jornada Técnica Mainframe](https://ead-rh.prodemge.gov.br/course/view.php?id=728) <br>
 
 01 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
