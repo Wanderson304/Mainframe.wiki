@@ -1,6 +1,6 @@
 **Formação**
 
-00 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) <br>
+00 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) -  <br>
 00 - [COBOL PARA PRINCIPIANTES](https://www.youtube.com/watch?v=alL_yyBqvSs) <br>
 00 - [Formação Básica Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) - Aula 02 - 1:10:00 <br>
 01 - [Jornada Técnica Mainframe](https://ead-rh.prodemge.gov.br/course/view.php?id=728) <br>
