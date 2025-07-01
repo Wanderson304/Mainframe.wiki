@@ -5,3 +5,7 @@
 02 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
 03 - [Cobol Curso Completo | Do básico a um Sistema com Telas](https://www.udemy.com/course/cobol-windows-completo/?couponCode=PMNVD2025) <br>
 04 - [Aprenda Cobol praticando em ambiente Mainframe](https://www.udemy.com/course/cobolmainframe/?couponCode=PMNVD2025) <br>
+
+**Outros**
+
+[Site de treinamentos da IBM](https://www.ibm.com/br-pt/products/z/resources/mainframe-skills) <br>
