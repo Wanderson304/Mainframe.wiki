@@ -2,6 +2,7 @@
 
 00 - [Formação Básica Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) - Aula 02 - 20:00 <br>
 01 - [Jornada Técnica Mainframe](https://ead-rh.prodemge.gov.br/course/view.php?id=728) <br>
+
 01 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 02 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
 03 - [Cobol Curso Completo | Do básico a um Sistema com Telas](https://www.udemy.com/course/cobol-windows-completo/?couponCode=PMNVD2025) <br>
