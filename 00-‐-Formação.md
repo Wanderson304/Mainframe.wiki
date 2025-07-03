@@ -3,10 +3,10 @@
 00 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) -  <br>
 00 - [COBOL PARA PRINCIPIANTES](https://www.youtube.com/watch?v=alL_yyBqvSs) <br>
 00 - [Formação Básica Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) - Aula 02 - 1:10:00 <br>
+00 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 01 - [Jornada Técnica Mainframe](https://ead-rh.prodemge.gov.br/course/view.php?id=728) <br>
 01 - [Formação JCL](https://github.com/Wanderson304/Mainframe/wiki/04-%E2%80%90--JCL) <br>
 
-01 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 02 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
 03 - [Cobol Curso Completo | Do básico a um Sistema com Telas](https://www.udemy.com/course/cobol-windows-completo/?couponCode=PMNVD2025) <br>
 04 - [Aprenda Cobol praticando em ambiente Mainframe](https://www.udemy.com/course/cobolmainframe/?couponCode=PMNVD2025) <br>
