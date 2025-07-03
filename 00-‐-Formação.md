@@ -5,7 +5,8 @@
 03 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 04 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
 
-05 - [Formação CICS](https://github.com/Wanderson304/Mainframe/wiki/03.1-%E2%80%90-CICS) <br>
+05.0 - [Formação CICS](https://github.com/Wanderson304/Mainframe/wiki/03.1-%E2%80%90-CICS) <br>
+05.1 - [Formação Control-M](https://github.com/Wanderson304/CONTROL-M/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 06 - [Jornada Técnica Mainframe](https://ead-rh.prodemge.gov.br/course/view.php?id=728) <br>
 07 - [Formação JCL](https://github.com/Wanderson304/Mainframe/wiki/04-%E2%80%90--JCL) <br>
 08 - [Formação DB2](https://github.com/Wanderson304/Mainframe/wiki/02-%E2%80%90-DB2) <br>
