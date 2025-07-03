@@ -25,3 +25,4 @@
 
 [Cobol - Aprenda Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) <br>
 [Cobol - Future Scho0lAED](https://www.youtube.com/watch?v=vluSJBJ3ztM&list=PLAmcV7bX-G6pW36G4yFyRCQyhqk9voF2v) <br>
+[Copilado de Links Cobol](https://www.tabnews.com.br/elainenunes/links-para-aprender-tecnologias-mainframecobol-jcl-cics) <br>
