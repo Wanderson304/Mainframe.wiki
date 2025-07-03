@@ -19,4 +19,4 @@
 
 **Consultas**
 
-[Lives de Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) <br>
+[Lives de Cobol - Aprenda Cobol](https://www.youtube.com/watch?v=b0MU6a2Jcwc&list=PLhXxywZAo3j2wcpbO-RrIa-7g7o1verKV) <br>
