@@ -1,6 +1,6 @@
 **Formação**
 
-01 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) - ... <br>
+01 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) - Aula 2 - ... <br>
 02 - [COBOL PARA PRINCIPIANTES](https://www.youtube.com/watch?v=alL_yyBqvSs) <br>
 03 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 04 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
