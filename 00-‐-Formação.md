@@ -1,7 +1,7 @@
 **Formação**
 
 01 - [Curso cobol - Conceitos](https://www.youtube.com/watch?v=gAHtrtHvrso&list=PLgNskZV5pQwRS_HnpZf-FubMZU6BFwrtL) - OK <br>
-02 - [COBOL PARA PRINCIPIANTES](https://www.youtube.com/watch?v=alL_yyBqvSs) - 01:35:00 <br>
+02 - [COBOL PARA PRINCIPIANTES](https://www.youtube.com/watch?v=alL_yyBqvSs) - 01:36:00 <br>
 03 - [Formação Cobol](https://aprendacobol.com.br/assinatura/) <br>
 04 - [Mainframe - do TSO ao ZOWE](https://www.udemy.com/course/aprendendo_mainframe/?couponCode=PMNVD2025) <br>
 04.1 - [VSAM](https://github.com/Wanderson304/Mainframe/wiki/03-%E2%80%90-VSAM) <br>
